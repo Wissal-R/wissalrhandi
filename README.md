@@ -50,7 +50,7 @@ Messagerie instantanée full-stack avec Socket.IO
 ## Contact
 
 - Email : wissalrhandi685@gmail.com
-- LinkedIn : [linkedin.com/in/wissalrhandi](https://linkedin.com/in/wissalrhandi)
+- LinkedIn : [www.linkedin.com/in/wissal-rhandi]
 - Téléphone : +212 7 00 22 17 69
 - Localisation : Khouribga, Maroc
 
