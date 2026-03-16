@@ -56,11 +56,5 @@ Messagerie instantanée full-stack avec Socket.IO
 
 ---
 
-## GitHub Stats
-
-![Wissal's GitHub stats](https://github-readme-stats.vercel.app/api?username=wissalrhandi&show_icons=true&theme=radical)
-
----
-
 **Recherche actuellement :** Stage PFA en Réseaux, Cybersécurité ou IoT
 ```
